@@ -59,9 +59,10 @@ function statsBar(deals) {
   return `<section class="stats" aria-label="Deal summary">
     <div><strong>${deals.length}</strong><span>deals checked</span></div>
     <div><strong>${stores}</strong><span>stores</span></div>
-    <div><strong>${usdWhole(totalSavings(deals))}</strong><span>total savings vs usual prices</span></div>
+    <div><strong>${usdWhole(totalSavings(deals))}</strong><span>total difference vs reference prices</span></div>
     <div><strong>${newLows}</strong><span>new lowest prices</span></div>
-  </section>`;
+  </section>
+  <p class="ref-note">Reference prices may be list, MSRP or comp values; actual savings can be lower.</p>`;
 }
 
 export function dealCard(d) {
@@ -128,7 +129,7 @@ export function dealView(d, allDeals) {
       <dt>Store</dt><dd>${escape(d.store)}</dd>
       <dt>Category</dt><dd>${escape(d.category)}</dd>
       <dt>Sale price</dt><dd>${usd(d.sale)}</dd>
-      <dt>Usual price</dt><dd>${usd(d.usual)}</dd>
+      <dt>Reference price</dt><dd>${usd(d.usual)}</dd>
       <dt>Discount</dt><dd>${inflated ? `${escape(discountLabel(d))} (you pay ${usd(d.sale - d.usual)} more than usual)` : `${escape(discountLabel(d))} (you save ${usd(d.usual - d.sale)})`}</dd>
       <dt>Price checked</dt><dd>${escape(checkedLabel(d.checked))}</dd>
       <dt>Price read in</dt><dd>${escape(d.source)}</dd>

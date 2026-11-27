@@ -6,7 +6,7 @@
 
 Deal Beacon is a Black Friday 2026 deal finder for shoppers: **31 real deals** across 5 stores (Amazon, Best Buy, Walmart, Newegg, Home Depot) and 13 categories, from a $19.99 Fire TV Stick to a $1,397.99 TCL 75" TV.
 
-Every price was read at its store on **27 Nov 2026** and each deal names its store, its source page and when it was checked. Every deal also carries an honest signal — **NEW LOW** (14), **STRONG DEAL** (15), **ROUTINE SALE** (1) or **INFLATED** (1) — with the evidence behind it. The one inflated listing (an RTX 5060 Ti at $829.99, far above its $429 launch price) is shown with a warning, not hidden: a finder that only shows bargains is not telling the truth.
+Every price was read at its store on **27 Nov 2026** and each deal names its store, its source page and when it was checked. Every deal also carries an honest signal — **NEW LOW** (13), **STRONG DEAL** (16), **ROUTINE SALE** (1) or **INFLATED** (1) — with the evidence behind it. The one inflated listing (an RTX 5060 Ti at $829.99, far above its $429 launch price) is shown with a warning, not hidden: a finder that only shows bargains is not telling the truth.
 
 ## What it does
 
